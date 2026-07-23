@@ -1,0 +1,124 @@
+on: workflow_dispatch
+env:
+  TRAFFMONETIZER: ${{ secrets.TRAFFMONETIZER }}
+jobs:
+  s1:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s2:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s3:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s4:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s5:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s6:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s7:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s8:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s9:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s10:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s11:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s12:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s13:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s14:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s15:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s16:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s17:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s18:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s19:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
+  s20:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - run: |
+          docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
+          sleep infinity
