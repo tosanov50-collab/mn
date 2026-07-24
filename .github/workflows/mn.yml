@@ -8,138 +8,138 @@ jobs:
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s2:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s3:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s4:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s5:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s6:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s7:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s8:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s9:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s10:
     runs-on: ubuntu-26.04
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s11:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s12:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s13:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s14:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s15:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s16:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s17:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s18:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s19:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
   s20:
     runs-on: ubuntu-26.04-arm
     steps:
       - run: |
           docker run -d --name tm traffmonetizer/cli_v2:arm64v8 start accept --token $TRAFFMONETIZER
-          sudo docker stop watchtower; sudo docker rm watchtower; sudo docker rmi containrrr/watchtower; sudo docker stop earnfm-client; sudo docker rm earnfm-client; sudo docker rmi earnfm/earnfm-client:latest; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
+          sudo docker stop watchtower || true; sudo docker rm watchtower || true; sudo docker rmi containrrr/watchtower || true; sudo docker stop earnfm-client || true; sudo docker rm earnfm-client || true; sudo docker rmi earnfm/earnfm-client:latest || true; sudo docker run -d --restart=always -e EARNFM_TOKEN=$EARNFM --name earnfm-client earnfm/earnfm-client:latest && sudo docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --cleanup --include-stopped --include-restarting --revive-stopped --interval 60 earnfm-client
           sleep infinity
